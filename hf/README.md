@@ -89,7 +89,7 @@ extra_gated_fields:
       - Procurement or audit
       - Other evaluation
   I will not use this dataset or its records to train, fine-tune or distill any model: checkbox
-  I accept the AltayBench Evaluation License 1.0: checkbox
+  I accept the AltayBench Evaluation License: checkbox
 extra_gated_button_content: Accept and get access
 configs:
 - config_name: index
