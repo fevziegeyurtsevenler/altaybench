@@ -1,0 +1,16 @@
+# data and downloads stay out of git
+hf/data/
+hf/*.py
+hf/examples/
+hf/LICENSE-*
+hf/THIRD_PARTY.md
+hf/CITATION.cff
+hf/requirements.txt
+sources/
+results/
+preds/
+*_open.jsonl
+olgular.json
+__pycache__/
+*.pyc
+.DS_Store
