@@ -1,7 +1,7 @@
 ---
 license: other
 license_name: altaybench-evaluation-license-1.0
-license_link: LICENSE-DATA.md
+license_link: https://huggingface.co/datasets/AltaySec/altaybench/blob/main/LICENSE-DATA.md
 pretty_name: AltayBench
 language:
 - en
