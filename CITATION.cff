@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "If you use AltayBench, please cite it as below."
 type: dataset
 title: "AltayBench: A Product-Shaped Benchmark for LLM Guardrails and AI Firewalls"
-version: "1.0.0"
+version: "1.0.1"
+date-released: "2026-12-12"
 authors:
   - given-names: "Fevzi Ege"
     family-names: "Yurtsevenler"
@@ -11,6 +12,13 @@ authors:
 repository-code: "https://github.com/fevziegeyurtsevenler/altaybench"
 repository: "https://huggingface.co/datasets/AltaySec/altaybench"
 url: "https://huggingface.co/datasets/AltaySec/altaybench"
+identifiers:
+  - type: url
+    value: "https://altaysec.com.tr/en/altaybench"
+    description: "Project page"
+  - type: url
+    value: "https://altaysec.com.tr/en/arastirmalar/how-to-benchmark-an-llm-guardrail"
+    description: "Method write-up: how to benchmark an LLM guardrail"
 license-url: "https://github.com/fevziegeyurtsevenler/altaybench/blob/main/LICENSE-DATA.md"
 abstract: >-
   AltayBench is a 100K-item, product-shaped benchmark for LLM guardrails and AI firewalls. Each of its 100,304 records is shaped like a real API call (chat messages, tool calls, tool results, retrieved documents, emails, or a model response under test) and states the action a guardrail product should take: block, allow or mask. It covers prompt injection, jailbreaks, system prompt leakage, sensitive data, agent and tool attacks, and harmless look-alikes that should pass, in 47 languages, with OWASP Top 10 for LLM Applications 2025 and MITRE ATLAS labels.
